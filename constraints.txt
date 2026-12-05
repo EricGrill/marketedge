@@ -45,7 +45,7 @@ pydantic_core==2.46.4
 pyflakes==3.4.0
 Pygments==2.20.0
 pytest==9.1.0
-pytest-asyncio==1.4.0
+pytest-asyncio==1.5.0
 python-dateutil==2.9.0.post0
 python-dotenv==1.2.2
 pytokens==0.4.1
